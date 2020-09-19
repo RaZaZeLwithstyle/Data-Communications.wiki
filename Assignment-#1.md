@@ -1,1 +1,6 @@
-# LASER TAG
+# Wi-Fi 
+
+## Abstract
+This project serves to provide general information about wireless networks, or to be more specific - Wi-Fi. This project will also offer the most important information about Wi-Fi which include: What is Wi-Fi, how Wi-Fi developed over time, and how does it work. Finally, this project will focus on user's security when connecting to public Wi-Fi networks and what can a user do in order to protect himself and his data from the attacks.
+## Introduction
+It is said that human beings have some biological needs such as: oxygen, food, shelter, clothing; that they need to have available in order to survive. Though it certainly is not a biological need, Wi-Fi has become so available in today's world that it can be considered a necessity. Although Wi-Fi has a huge amount of benefits and makes our life easier, there are still some flaws that need to be addressed. Focus of this project will be towards one of the downsides of Wi-Fi, more specifically, vulnerability of user's personal information and data to KRACK attacks.
