@@ -34,41 +34,26 @@ PANs are most often used to connect devices used for entertainment such as headp
 **HAN**
 Home area network is the network which has a goal to enhance quality of life. It is different to PAN because it has bigger range and connects smart devices such as printers, computers, smart meters, smart plugs, heaters, air conditioners and so on. It provides user with the ability to control and monitor these devices in order to reduce energy consumption as well as to provide more security to the home.
 It uses similar setup to the one of LAN, with modems, routers, network bridges and wireless access points. Wireless setups are more common since they are very easy to install and do not have many cables which would decrease home décor.
-HAN can be centralized or decentralized. If it is centralized, all devices are connected to one controller which sends and receives data wirelessly, to and from other devices in the secured network. Problem is if the controller fails, the whole system fails. Centralized system is easy to implement since only controller needs to be programmed. If the system uses wired communication, controller can be connected to battery, so in case controller fails to operate, not all functions are lost since the sensors are powered through wires. In the decentralized systems, there are multiple sensors connected to multiple controllers, but this technology is very robust and not so easy to install. 
 
 
 ## Methodology
 
-
-"KRACK" stands for Key Reinstallation Attack and their purpose is stealing credentials, credit card numbers, or any other type of data transmitted over the network which can be used against the victim.
-
-As stated previously, every encrypted WPA2 connection begins with a four-way handshake sequence. Trick is that not the entire sequence is required for reconnecting. In order to establish faster reconnections, only the third part of the "four-way handshake" needs to be retransmitted. This means that, once a user reconnects to a familiar Wi-Fi network, that network resends them only the third part of the handshake sequence. Process of resending can occur multiple times to make sure the connection is successful. That repeatable 3rd step is the vulnerability that can be exploited.
-Further process is explained below:
-"An attacker can set up a clone of a Wi-Fi network that the victim has previously connected to. The clone network can provide access to the Internet, so the victim won’t notice a difference. When the victim tries to reconnect to the network, the attacker can force them to join the clone network instead, positioning themselves as a on-path attacker. During the connection process, the attacker can keep resending the third part of the handshake to the victim’s device. Each time the user accepts the connection request, a small piece of data is decrypted. The attacker can aggregate this series of communications to crack the encryption key. Once the WPA2 encryption has been compromised, the attacker can use software to capture all the data transmitted by the victim over the Wi-Fi network."
-
+There many possible errors and problems with each and every one of these networks, some of them are stated in the introduction, but I will just present one that can happen in **Home Area Network**. This network has becoming more popular every day, but it also has its downsides depending on the way its system is installed.
+HAN's system can be centralized or decentralized. If it is centralized, all devices are connected to one controller which sends and receives data wirelessly, to and from other devices in the secured network, but it can also use wired communication. Problem is if the controller fails, the whole system fails. In the decentralized systems, there are multiple sensors connected to multiple controllers, but this technology is very robust and not so easy to install. 
+<br>
+![](https://github.com/RaZaZeLwithstyle/Data-Communications/blob/master/Assignment%20%232/Documentation/home-area-network.jpg)
+<br>
 
 
 ## Results
-According to the research, developers and security experts discovered these vulnerabilities before the hackers, and that is the main reason there are not many reports of KRACK attacks today. However, by reversing the process and understanding how KRACK attacks actually work, developers came through with possible solutions for this problem. 
-First and most important a user can do is to always keep their devices updated, simply because operating systems are always patching these vulnerabilities to make sure that they are not used against their clients.
-Second thing is to be remembered when surfing the web. Users should use "HTTPS" secure connection when browsing whenever possible, since this option is available in most of the browsers.
-Third thing a user can do to increase security is SSL. "SSL (Secure Socket Layer) is the standard security technology for establishing an encrypted link between a web server and a browser. This secure link ensures that all data transferred remains private. It’s also called TLS (Transport Layer Security)." 
-There are millions of websites who have already implemented SSL in order to protect the data of their customers.
+Centralized system in HANs is easy to implement since only controller needs to be programmed, but that is also the major risk, because as stated above, if the controller does not work, whole system is down. On the other hand, if the system uses wired communication, controller can be connected to a battery, so in case controller fails to operate, not all functions of the system are lost since the sensors are powered through wires and can maintain the system for enough time that user can find solution or ask for help.
 ## Conclusion
-Internet is everywhere and it is a very significant part of our everyday lives. While we continue to use its advantages to our own benefit, we must not forget that nothing is perfect and there is always the other side of the coin. The same thing applies to Wi-Fi. KRACK attacks are just one downside of Internet. So, in order to keep our data safe and secure, we should always keep our eyes open and our systems updated.
+Topic of this project was data travelling through different types of networks, from one computer to another. This paper discussed technical necessities of each network or to be more specific, what is needed to setup a specific network successfully. Since the travel of data works similarly in different networks, for instance, WAN is has the same data traveling ways like LAN, but of course has additional ones, so the things that are the same, weren't mentioned twice. 
 ## Future work
-There are lot of improvements possible in this field, and some of the ideas are to develop a software which would detect if a user is being attacked.
+With the constant developing of technologies, this paper can become outdated in years to come, and new errors and ways of breaching the network security can always occur, so these are the topics to be focused on in the future.
 ## References 
-1. Abdullah Alabdulatif, Xiaoqi May, Lars Nolle, “Analyzing
-and attacking the 4-way handshake of IEEE 802.11i
-standard”, 8th International Conference for Internet
-Technology and Secured Transactions (ICITST-2013):
-382 – 387, 2013.
-2. Aldo Cassola and William Robertson, “A Practical,
-Targeted, and Stealthy Attack Against WPA Enterprise
-Authentication”, Northeastern University College of
-Computer and Information Science. 
-3. “Key Reinstallation Attacks.” KRACK Attacks: Breaking WPA2, www.krackattacks.com/?fbclid=IwAR1C2EmQztflbXh2uTxkY2SYs_aipLRfw70BqdkKiMLoBhBAP0wnVG4-a_c. 
-4. “What Is a KRACK Attack? | How to Protect Against KRACK Attacks.” Cloudflare, What is a KRACK Attack? | How to Protect Against KRACK Attacks. 
+1. https://www.ionos.com/digitalguide/server/know-how/the-different-network-types/
+2. https://sites.google.com/site/pnutpck11/lesson-4---networking-technologies-overview
+3. https://laptrinhx.com/osi-model-2740957779/
 
  
