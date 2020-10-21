@@ -11,6 +11,9 @@ LAN can have two types which are Client/Server LAN and Peer-to-peer LAN. In the 
 When a user wants to send data over the internet, TCP/IP (protocols that computers use to communicate with each other over the internet) breaks the information into packets, which are smaller parts/blocks of information that besides the data about information also contain some data that ensure that packets can travel safely through the internet until they reach their destination. There are also few pieces of hardware that are there to help this process such as routers, hubs, switches, bridges and repeaters. 
 When it comes to LAN, we use hub or switch. Switch is more advanced than hub, because hub sends information to all devices in the network and device itself should choose whether he wants to accept the information, whereas switch can determine to which address information should be sent. 
 When all requirements mentioned above are checked, we come to the most important part of the whole process of data traveling – OSI Model and its 7 layers. These layers are designed to ensure that data arrives to its destination intact. 
+<br>
+![](https://github.com/RaZaZeLwithstyle/Data-Communications/blob/master/Assignment%20%232/Documentation/osi.jpg)
+<br>
 In application layer, users and quality of service are identified via attached header, and this layer is the only part of the process a user sees.  Next layer is presentation or sometimes called syntax layer which is concerned of encrypting the data and compression. Session layer establishes and manages the connections between applications. Transport layer as you can imagine is there to make sure the data is transported fully. Then we have network layer whose primary role is to find the best route for the message. Data-link layer controls the process and ensures that all packets are delivered and holds copies of them until it receives confirmation. Last layer is physical layer which encodes packets and sends them further to the medium which will carry them further.
 There are of course some errors possible with LANs and they can come in form of bad setup of cables or some mechanical issue there, then it might happen that 2 computer have the same IP address in the LAN which will cause data transfer to fail. Another factor that can cause issues indirectly is certainly bad weather in form of floods, rains, storms etc. which further affect the LAN’s setup.
 <br>
@@ -18,6 +21,8 @@ There are of course some errors possible with LANs and they can come in form of 
 Similar to with LANs,  ‘packet switching’ is also another way of setting up WANs. Another way is ‘cable modem’ which is very common all over the world. It is a type of network-bridge that uses radio waves and coaxial cable setup. Cable modems provide its users broadband internet access. 
 Fiber optic communication sends pulses of infrared light through optical fiber. Light is the carrier of information, and this technology is used instead of ‘cable modems’ when there is a need of more security and less interference, but is also more expensive. 
 Dial-up and Digital subscriber line can also be used to establish WAN.
+<br>
+![](https://github.com/RaZaZeLwithstyle/Data-Communications/blob/master/Assignment%20%232/Documentation/WAN1.png)
 <br>
 **MAN**
 Metropolitan Area Network is a network that connects multiple LANs and therefore covers larger area than LAN, but still significantly smaller than WAN. Still, it is very much in use today since it can connect cities or multiple branches of a firm into a private MAN. Setups for MAN are provided by network operators and are somewhat similar to those mentioned in WAN settings. We have leased lines, and high performance routers, fiber based connections that are in use in order to provide faster data transfer in the network. Wireless LANs exist, so it is only logical that there are Wireless MANs (WLAN) as well and they work similarly to WLANs where users connect to hotspots which are available on several locations in MAN, but only in those locations where cabling has been laid.
@@ -34,7 +39,6 @@ HAN can be centralized or decentralized. If it is centralized, all devices are c
 
 ## Methodology
 
-![4 way handshake](https://github.com/RaZaZeLwithstyle/Data-Communications/blob/master/Assignment%20%231/Documentation/4%20way%20handshake.gif)
 
 "KRACK" stands for Key Reinstallation Attack and their purpose is stealing credentials, credit card numbers, or any other type of data transmitted over the network which can be used against the victim.
 
@@ -42,7 +46,7 @@ As stated previously, every encrypted WPA2 connection begins with a four-way han
 Further process is explained below:
 "An attacker can set up a clone of a Wi-Fi network that the victim has previously connected to. The clone network can provide access to the Internet, so the victim won’t notice a difference. When the victim tries to reconnect to the network, the attacker can force them to join the clone network instead, positioning themselves as a on-path attacker. During the connection process, the attacker can keep resending the third part of the handshake to the victim’s device. Each time the user accepts the connection request, a small piece of data is decrypted. The attacker can aggregate this series of communications to crack the encryption key. Once the WPA2 encryption has been compromised, the attacker can use software to capture all the data transmitted by the victim over the Wi-Fi network."
 
-![before after krack](https://github.com/RaZaZeLwithstyle/Data-Communications/blob/master/Assignment%20%231/Documentation/before%20after%20krack.jpeg)
+
 
 ## Results
 According to the research, developers and security experts discovered these vulnerabilities before the hackers, and that is the main reason there are not many reports of KRACK attacks today. However, by reversing the process and understanding how KRACK attacks actually work, developers came through with possible solutions for this problem. 
