@@ -3,38 +3,42 @@
 This assignment will provide basic information on what are VPN, NAT and DHCP. After presenting that information, the focus of this assignment will shift to describe differences between them.
 ## Introduction
 **VPN** stands for **Virtual Private Network** and the main purpose of this network is to give users higher level of online privacy. It accomplishes that by creating a private network, but is uses existing public networks to do so. It basically masks user's IP address and therefore making others unable to track his actions. Different layers of security (encryption) within VPN, serve to protect user's activity online (surfing, browsing is anonymous) and important data (ex. paying bills etc.)
-
+**Network address translation** - **NAT** can be defined as a process in which a network device gives/assigns one network address to a computer, or a group of computers inside private network. Its main purpose is lowering the number of public network addresses a certain business or organization must use and by doing so it saves that organization's resources and increases its security. Over the time, NAT has become very popular because it has ability to conserve the global address space when the whole world was facing the limits of IPv4 address. With NAT one address can cover up all devices in a private network. It is very important aspect of network's firewall security since it provides more control of data traffic on both sides of firewall.
+**DHCP** or **Dynamin Host Configuration Protocol** is a network management protocol used on IP networks. Its main purpose is to automatically assign an IP address to every host on the network so that they can establish communication in that particular network. In today's world, speed is everything and even though DHCP was discovered few decades ago, it still plays a significant role in today's world as well and it still hasn't met its match when it comes to ensuring that devices are joined and configured correctly on the network. DHCP reduces time and errors because process is automatic, instead of assigning the addresses manually and it can also limit for how long one device keep its assigned address in the network. 
+DHCP has a couple of components.<br>
+DHCP server is a device running DHCP service and it holds IP address and other related information. 
+<br>
+DHCP client is an endpoint device which receives information from a server (computer, phone, tablet..)
+<br>
+IP address pool - range of IP addresses available to clients.
+<br>
+Subnet - Subnet is a part/segment of a network. Networks are split into subnets in order to be easily manageable. 
+<br>
+Lease - Time length of the IP address held by a client. After it expires, client must renew it.
 
 
 ## Methodology
-Some most common causes of congestion are: Over-subscription, Poor network design/misconfiguration, Over-utilized devices, Faulty devices, Security attacks.
-**Over-subscription** is a case, like mentioned above, where network is supposed to handle more traffic than it is capable of handling in a given time frame. Easiest way to combat this issue is by purchasing more bandwidth from network provider. Another thing that can be useful is implementing QoS (Quality of Service) features, which are used to make sure that most important applications can still function even if network becomes congested.
-That is why we witness a repeating situation where internet speed and connection are better during the night, or to be more precise, out of the 'busy' hours which are considered to be during the working hours of a day.
-**Poor network design** is a more serious problem than over-subscription since it causes a decrease in performance. But on the other hand, it doesn't happen so often like over-subscription does. Issues with poor network design are somewhat more difficult to fix, because most of the time the network is still in use, so changes must be made step by step, not all at once.
-**Over-utilized devices** problem relates mostly to routers and switches, which are also designed to handle a certain amount of network throughput. So if traffic becomes high through a device like that, it means that the device will be over-utilized. Consequences of that are higher CPU utilization and with that - packet drops, which ultimately leads to congestion on the network.
-Faulty devices need to be replaced, whereas over-utilized devices should be tested and replaced if it means that they can improve the features of the system.
-**Security attacks** can also affect network congestion in form of viruses, malware, and probably most common Denial of Service (DoS) attacks.
+As stated in the introduction, the focus of this assignment is to describe the differences between VPN, NAT, and DHCP; but the truth is, they really do not have much in common except that they are all related to IP addresses. There really are no categories in which we can measure/evaluate the differences properly except maybe the range where VPN network communication is dominant.
 <br>
-![](https://github.com/RaZaZeLwithstyle/Data-Communications/blob/master/Assignment%20%233/Documentation/dos.png)
+Out of these three, it can be stated that DHCP has the most security issues. DHCP requires no authentication and therefore any client is able to join the network fairly quick and easy. That opens up numerous security risks from both client and server side, with misuse of information by unauthorized clients/servers. That is why DHCP are prone to DoS and Man-in-the-Middle cyber attacks.<br>
+On the other hand, VPN's main use it to provide more safety and privacy on the network.
 <br>
- All types of attacks should be combated as soon as they are discovered, that is why monitoring and understanding the capabilities of your network is key, because if you understand what your system can do, you will notice changes in traffic quickly with the help of the existing software such as the one that company "Software Winds" offers. 
-Software like this keeps track of congestion in your network by providing information on the possible causes, troubleshooting, performing congestion tests and most importantly provides additional layer of security.
+Differences between NAT and DHCP are very obvious once one understands their primary purposes. In simple words, DHCP is used for helping new clients on the network, by assigning an IP address dynamically, whereas, NAT is for translating clients who are already on the network to different IP addresses also dynamically. After applying this, they appear to the other networks like they have a different IP address than they actually do.
 <br>
-![](https://github.com/RaZaZeLwithstyle/Data-Communications/blob/master/Assignment%20%233/Documentation/solarwinds.png)
-<br>
-Still, one must be aware that network congestion can still happen in the well designed networks, so it is fair to say that it is impossible to fully get rid of it, but we can maintain and lower it.
-
+VPN and NAT can work together if configured properly, but they also can create issues, since the NAT changed one part of IP address of the data packages, which can cause that package to not be recognize further in VPN. In simpler words, after a packet goes through the NAT process, it has a different network address, but after a packet goes through the VPN tunneling process, it has the same network address. That is where errors can occur. 
 
 ## Results
-While there are many events that can lead to congestion in network, in Methodology some of the most common causes of congestion were presented. Over-subscription, Poor network design/misconfiguration, Over-utilized devices, Faulty devices, and Security attacks. While network congestion is a repeating problem, it is important to know that all these problems have a possible solution of their own, which are presented in more detail in methodology of this assignment.
+In methodology, security risk for DHCP is explained and although it is not very reliable, the DHCP does address some of these issues with **Relay Agent Information Option**. This option 'tags' messages as they appear on network and allows admins to have at least some control of the data in the network by tracking those tags and making sure they are not misused.
+<br>
+Other differences are also addressed and explained in methodology, but most important thing in understanding the differences is first understanding how each of them works and how each of them is related to the topic of IP addresses.
 ## Conclusion
-This assignment served to provide the basic information on network congestion, what is it, how does it happen, and what are the main causes of it. Furthermore, it emphasized the need to monitor and control it constantly, in a way suitable/affordable for you or your business. Some issues have been presented and possible solutions provided.
+The purpose of this assignment was to explain differences between VPN, NAT and DHCP. After presenting and explaining how each of them work, it can be concluded that finding the actual differences to compare one to another is hard. It is clear that each topic is related to IP addresses, but in different ways. Despite of that, some comparisons have been made and presented in the methodology.
 ## Future work
-As stated in this project, despite the best efforts, network congestion cannot be eliminated for good, so the future work can be focused on finding even better ways of preventing and controlling network congestion.
+Future work can focus on more in-depth research of relationship between VPN and NAT, as well as finding new ways of making DHCP more secure.
 ## References 
 1. https://us.norton.com/internetsecurity-privacy-what-is-a-vpn.html
-2. https://tools.ietf.org/html/rfc896
-3. https://www.sandvine.com/hubfs/downloads/archive/whitepaper-network-congestion-management.pdf
-4. https://www.pcwdld.com/network-congestion
+2. https://whatismyipaddress.com/nat
+3. https://www.networkworld.com/article/3299438/dhcp-defined-and-how-it-works.html
+4. https://www.ibm.com/support/knowledgecenter/ssw_ibm_i_73/rzaja/rzajavpnnat.htm
 
  
