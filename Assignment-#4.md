@@ -14,7 +14,7 @@ DHCP client is an endpoint device which receives information from a server (comp
 <br>
 IP address pool - range of IP addresses available to clients.
 <br>
-https://github.com/RaZaZeLwithstyle/Data-Communications/blob/master/Assignment%20%234/Documentation/dhcp%20pool.jpg
+![](https://github.com/RaZaZeLwithstyle/Data-Communications/blob/master/Assignment%20%234/Documentation/dhcp%20pool.jpg)
 <br>
 Subnet - Subnet is a part/segment of a network. Networks are split into subnets in order to be easily manageable. 
 <br>
