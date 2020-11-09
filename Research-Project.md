@@ -9,7 +9,7 @@ This project's goal is to explain and describe the importance of cyber security 
 4) _Operational security_ - focuses on internal part of business security and permissions in the chain of command <br>
 5) _User education_ - goal of this category is to eliminate unintentional security breaches by uneducated users <br>
 6) _Disaster recovery_ - basically a plan of what steps should be taken if an attack occurs <br>This field is always evolving, but so are the threats. The attackers are becoming more and more creative and in recent years we are witnessing a trend of cyber attacks getting at least doubled each year. The most frequent targets of these attacks are medical services and records, banks, retailers, and public services. Still, it is important to know that every part of a business connected to a network is not safe from these attacks, as long as there is some data or information that can be used to compromise user or business. 
-<br>Three major types of cyber attack are:<br>
+<br>Three major types of cyber attacks are:<br>
 1) **Cybercrime** - Single attacker or smaller group wanting to get some financial benefit or just cause disruption <br>
 2) **Cyber-attack** - It is more carefully planned and it often has some personal or political agenda, not only financial <br>
 3) **Cyber-terrorism** - Arguably the highest form of cyber attack since it is very broad and main goal of these attacks is to cause panic and fear in an electronic system <br>
