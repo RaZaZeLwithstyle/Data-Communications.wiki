@@ -19,27 +19,43 @@ _SQL injection_ - focuses on getting advantage of unprotected data in databases 
 _DoS attacks_ - Denial of service attacks are probably most common source of disruption, because they overflow a system with requests which disables the system of working properly<br>
 _Phishing_ - is targeting mostly victims mostly via email in hope of getting some information (credit card number) that would give them financial benefit
 
-
-
-
-
+### Encryption
+**Encryption** can be most closely defined as a security method implemented to help protect and secure data. Security and privacy of the data are provided by encoding the data that is being sent over the internet, the data that is being received, and data that is potentially being stored on an electronic device. To go more into detail, in encryption the data, for example, a readable/plain text is being encoded into an unreadable format which is called **"cypher text"**. Reverse process is called **"decryption"** and it occurs when the message has reached its intended client, and only then can he read the message in its original form. To unlock decrypt the data, both parties, sender and receiver need to have an **encryption key**. Because they are created by algorithms each and every key is randomly generated and therefore, unique.
+<br>
+There are two systems of encryption: _Symmetric_ and _Assymetric_. In **Symmetric** system, one password is used both for encryption and decryption of the data, whereas, in **Assymetric** systems there two keys for those processes. One key is public and the other one is private. The public key is used for encryption of the data and that is why it is available to public. On the other hand, private key is used for decryption and therefore it is not available to everyone.
+<br>
+As stated above, there are two systems of encryption, but among those, there are multiple types of encryption which are focused on different aspects of security.<br>
+_Data Encryption Standard - DES_ - today is considered obsolete due to new technologies, but it was the first type of encryption developed by the US government in 1970s.
+<br>
+_Triple DES_ - is successor of DES. As the names states, it runs DES encryption three times, so it basically enhances the performance of DES. It does that by first encrypting, then decrypting and finally encrypting the data again.
+<br>
+_RSA_ - encryption tool that got his name by starting letters of three scientists who invented it. It provides a higher level of protection comparing to DES and Triple DES. It is used today primarily to secure data in transit since its strong algorithms generate very long encryption keys.
+<br>
+_TwoFish_ - defining characteristic of this type of encryption is its speed. It uses algorithms for encryption that are fastest on the market, it is applicable for both hardware and software and best of all, it is free and available for everyone.
+<br>
+_Secure socket layer (SSL)_ - probably most familiar to variety of users. This encryption mechanism is used by websites to protect users who visit the website. It is fairly easy to notice if a website is secure since its address is slightly different. Instead of "http" in URL, there is "https". This means that all data and processes user performs on website are protected.
 
 ## Methodology
-As stated above, new ways of protection are constantly evolving, but these are just some tips everyone, no matter their IT knowledge can apply to boost their security:<br>
+As stated above, new ways of protection are constantly evolving, but these are just some tips everyone, regardless of 'IT knowledge' can apply to boost their security:<br>
 1) Keep the operating system and software updated<br>
 2) Remember to use anti-virus software <br>
 3) Try to use stronger password and never store them on the system<br>
 4) Avoid checking emails from unknown sources and clicking on the content inside<br>
-5) Avoid connecting to open public WiFi networks
+5) Avoid connecting to open public WiFi networks (or if you must, use VPN as well, to add another layer of protection)
+
+<br>
+Encryption is just one branch of cyber security, but its importance is undeniable. Encryption is there to ensure that even if a cyber attack occurs and it is successful, the attackers cannot access user's data. As stated above, everyone connected to a network is vulnerable. So, to be more specific, encryption is important for these reasons: <br>
+1) Internet security breaches are real, and threats are constantly evolving
+<br>
+2) Encryption protects data in transit
+<br>
+3) Hacking has become a business. Large companies are willing to do anything in order to get an edge over the competition, and today, that includes paying for services of hackers to collect data from competitors.
+<br>
 
 ## Results
-In methodology, security risk for DHCP is explained and although it is not very reliable, the DHCP does address some of these issues with **Relay Agent Information Option**. This option 'tags' messages as they appear on network and allows admins to have at least some control of the data in the network by tracking those tags and making sure they are not misused.
-<br>
-Other differences are also addressed and explained in methodology, but most important thing in understanding the differences is first understanding how each of them works and how each of them is related to the topic of IP addresses.
-## Conclusion
-The purpose of this assignment was to explain differences between VPN, NAT and DHCP. After presenting and explaining how each of them work, it can be concluded that finding the actual differences to compare one to another is hard. It is clear that each topic is related to IP addresses, but in different ways. Despite of that, some comparisons have been made and presented in the methodology.
+In this project, topic of cyber security was presented and explained in introduction. After presenting information, some issues regarding this topic were also presented and possible solutions explained in methodology. Furthermore, this project shifted its focus towards the encryption. Necessary information about this topic were provided, to better understand the importance of using encryption in cyber security.
 ## Future work
-Future work can focus on more in-depth research of relationship between VPN and NAT, as well as finding new ways of making DHCP more secure.
+Future work can focus towards following the developments in technology, since field of cyber security is sensitive because it is always evolving, that is why some information presented in this project can become outdated in following years.
 ## References 
 1. https://cybersecurity.osu.edu/cybersecurity-you/use-right-tools/encryption
 2. https://us.norton.com/internetsecurity-privacy-what-is-encryption.html
