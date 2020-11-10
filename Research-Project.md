@@ -13,14 +13,15 @@ This project's goal is to explain and describe the importance of cyber security 
 <br>
 This field is always evolving, but so are the threats. The attackers are becoming more and more creative and in recent years we are witnessing a trend of cyber attacks getting at least doubled each year. The most frequent targets of these attacks are medical services and records, banks, retailers, and public services. Still, it is important to know that every part of a business connected to a network is not safe from these attacks, as long as there is some data or information that can be used to compromise user or business. 
 <br>Three major types of cyber attacks are:<br>
-1) **Cybercrime **- Single attacker or smaller group wanting to get some financial benefit or just cause disruption <br>
-2) **Cyber-attack** - It is more carefully planned and it often has some personal or political agenda, not only financial <br>
-3) **Cyber-terrorism** - Arguably the highest form of cyber attack since it is very broad and main goal of these attacks is to cause panic and fear in an electronic system <br>
-There are various ways in which these attacks can be performed such as: 
-_Malware_ - a malicious software attacker uses to another user's device in order to get some monetary benefit. Viruses, Trojans, Spyware, Adware are just some of them.<br>
-_SQL injection_ - focuses on getting advantage of unprotected data in databases <br>
-_DoS attacks_ - Denial of service attacks are probably most common source of disruption, because they overflow a system with requests which disables the system of working properly<br>
-_Phishing_ - is targeting mostly victims mostly via email in hope of getting some information (credit card number) that would give them financial benefit
+1) Cybercrime - Single attacker or smaller group wanting to get some financial benefit or just cause disruption <br>
+2) Cyber-attack - It is more carefully planned and it often has some personal or political agenda, not only financial <br>
+3) Cyber-terrorism - Arguably the highest form of cyber attack since it is very broad and main goal of these attacks is to cause panic and fear in an electronic system <br>
+There are various ways in which these attacks can be performed such as: <br>
+
+Malware - a malicious software attacker uses to another user's device in order to get some monetary benefit. Viruses, Trojans, Spyware, Adware are just some of them.<br>
+SQL injection - focuses on getting advantage of unprotected data in databases <br>
+DoS attacks - Denial of service attacks are probably most common source of disruption, because they overflow a system with requests which disables the system of working properly<br>
+Phishing - is targeting mostly victims mostly via email in hope of getting some information (credit card number) that would give them financial benefit
 
 ### Encryption
 **Encryption** can be most closely defined as a security method implemented to help protect and secure data. Security and privacy of the data are provided by encoding the data that is being sent over the internet, the data that is being received, and data that is potentially being stored on an electronic device. To go more into detail, in encryption the data, for example, a readable/plain text is being encoded into an unreadable format which is called **"cypher text"**. Reverse process is called **"decryption"** and it occurs when the message has reached its intended client, and only then can he read the message in its original form. To unlock decrypt the data, both parties, sender and receiver need to have an **encryption key**. Because they are created by algorithms each and every key is randomly generated and therefore, unique.
